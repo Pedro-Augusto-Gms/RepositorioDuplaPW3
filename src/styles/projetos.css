@@ -1,0 +1,41 @@
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.projeto-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.25s, transform 0.2s;
+}
+
+.projeto-card:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  transform: translateY(-3px);
+}
+
+.projeto-thumb {
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+}
+
+.projeto-info {
+  padding: 1.2rem;
+  background: var(--card);
+}
+
+.projeto-info h4 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.projeto-info p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
